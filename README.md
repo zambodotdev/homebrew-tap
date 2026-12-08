@@ -2,7 +2,7 @@
 
 **Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
 
-[![verifiable receipts](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fzambo.dev%2Fapi%2Fstats&query=%24.public_receipts&label=verifiable%20receipts&color=c6ff3d&cacheSeconds=300)](https://zambo.dev/numbers/)
+[![verifiable receipts](https://zambodotdev.github.io/badge-receipts.svg)](https://zambo.dev/numbers/)
 
 The Homebrew tap for Zambo tools. One tap, one install, and `aer1-scan` is on your terminal: it finds every Zambo receipt link in a file, a page, or stdin and checks each one against the AER-1 verification endpoint, so a "done" claim in a document can be checked in seconds instead of taken on trust.
 
