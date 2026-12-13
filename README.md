@@ -1,6 +1,6 @@
 # Zambo Homebrew tap
 
-**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+**Free 72-hour trial, live now:** call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call. No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
 
 [![verifiable receipts](https://zambodotdev.github.io/badge-receipts.svg)](https://zambo.dev/numbers/)
 
@@ -42,7 +42,7 @@ A receipt proves the saved result was not changed since the call ran. It does no
 
 ## The system behind the receipts
 
-Zambo is the verifiable work layer for AI: 153 tools behind one MCP endpoint, cross-AI continuity through HANDOVER, the flagship, and a verifiable AER-1 receipt for every job. Free trial: 72 hours from the first successful work tool, started by verifying an email and receiving a private access key, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
+Zambo is the verifiable work layer for AI: 154 tools behind one MCP endpoint, cross-AI continuity through HANDOVER, the flagship, and a verifiable AER-1 receipt for every job. Free trial: call request_trial inside the MCP (https://zambo.dev/mcp) with your email, open the confirmation link it sends you, and your 72 hours start on your first real work call, with no card and no account. Handover pickup and receipt verification are always free, during the trial and after it. Day Pass: $0.99 for 24 hours. Zambo Pass: $29 for 30 days ($19 for 30 days for $ZAMBO holders). Lifetime Pass: $250 once. No annual tier.
 
 Add Zambo to your AI: https://zambo.dev/add/?ref=homebrew-tap
 
